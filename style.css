@@ -1,0 +1,29 @@
+body {
+background: #0C0B15;
+color: #fff;
+font-family: "Inter", sans-serif;
+}
+
+.card-fintech {
+background: #161622;
+border-radius: 14px;
+color: white;
+}
+
+.form-control {
+background: #1A1A27 !important;
+color: white !important;
+border: none !important;
+border-radius: 10px !important;
+}
+
+.btn-success {
+background: linear-gradient(90deg, #26D8A5, #0CB6FF) !important;
+border: none !important;
+font-weight: bold;
+color: #081017 !important;
+}
+
+.progress-bar {
+background: linear-gradient(90deg, #26D8A5, #0CB6FF) !important;
+}
